@@ -1,0 +1,12 @@
+Internet
+   ↓
+WAF
+   ↓
+HTTPS LB
+   ↓
+MIG
+   ↓
+   ├── herald (bad)
+   └── norrin (Secret Manager) 🔥
+   ↓
+Postgres (private)
