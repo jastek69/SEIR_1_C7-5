@@ -5,9 +5,9 @@ Infrastructure decides what can exist.
 Identity decides who is trusted.
 This program teaches both — responsibly.
 
-Systems Engineering & Identity Responsibility (SEIR-I) is a 18 month applied program focused on how identity, access, and trust are designed and operated in modern cloud environments. While many programs treat identity as a configuration detail, this program treats identity as a primary system of responsibility. Students learn how access is granted, extended, audited, and recovered across cloud platforms.
+Systems Engineering & Identity Responsibility (SEIR-I) projects are focused on how identity, access, and trust are designed and operated in modern cloud environments. These projects treat identity as a primary system of responsibility. They cover how access is granted, extended, audited, and recovered across cloud platforms.
 
-This program uses Google Cloud Platform (GCP) as the primary infrastructure environment, with Microsoft Entra ID (Azure Active Directory) as the identity authority. Students learn how identity is extended from Microsoft into GCP using federation, SSO, and modern authentication protocols. The emphasis is not on setup alone, but on understanding failure modes, blast radius, and recovery.
+These projects use Google Cloud Platform (GCP) as the primary infrastructure environment, with Microsoft Entra ID (Azure Active Directory) as the identity authority. It covers how identity is extended from Microsoft into GCP using federation, SSO, and modern authentication protocols. The emphasis is on setup, understanding failure modes, blast radius, and recovery.
 
 
 3️⃣ Summary of Project to Be Covered
@@ -43,16 +43,15 @@ These labs focus on who is allowed to do what, where, and why — across clouds:
     Human-in-the-loop enforcement for identity decisions
  
 
-## Description of Challenge Labs
+## Description of Challenges
 Engineered Difficulty for Identity Systems
-    Identity labs are not demos.
-    They are controlled encounters with risk.
+    These are controlled encounters with risk.
 
-Challenge Lab Examples
-“The Lockout Lab”
+Challenge Examples:
+“The Lockout”
     Automation succeeds.
     Access fails.
-    Students must recover identity access without breaking trust boundaries.
+    Must recover identity access without breaking trust boundaries.
 
 Teaches:
     Recovery discipline
@@ -60,7 +59,7 @@ Teaches:
 
 “Federation That Worked Yesterday”
     SSO breaks after a seemingly unrelated change.
-    Students must prove where trust failed across clouds.
+    Prove where trust failed across clouds.
 
 Teaches:
     Federation fragility
@@ -97,8 +96,8 @@ Teaches:
     Respect for identity systems
     Professional judgment
 
-Optional: Relevant Certifications (Not Required, Not the Goal)
-Certifications are supporting tools, not outcomes.
+Optional: Relevant Certifications
+*NOTE: Certifications are supporting tools, not outcomes.* 
 Students may optionally pursue:
     Microsoft SC-300 (Identity and Access Administrator)
     Microsoft AZ-104 (Azure Administrator)
